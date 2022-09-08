@@ -1,0 +1,1 @@
+To access your instances of Bricknode Broker with this utility you can use the User Secrets in Visual Studio.
